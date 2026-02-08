@@ -1,0 +1,24 @@
+{
+  "name": "reddit-dump",
+  "version": "1.0.0",
+  "description": "CLI to fetch Reddit posts and comments as markdown",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "reddit-dump": "dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc",
+    "start": "node dist/cli.js"
+  },
+  "keywords": ["reddit", "markdown", "archive", "cli"],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.24.0",
+  "devDependencies": {
+    "@types/node": "^25.2.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
